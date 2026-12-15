@@ -38,12 +38,12 @@ import TimeLineElement from "../components/cv/TimeLine.astro";
   <div class="time-line-container grid gap-4 mb-10 text-white">
     <TimeLineElement
       title="San Jose State University"
-      subtitle="M.S. Electrical Engineering"
-      date="Expected June 2027"
+      subtitle="M.S. Electrical Engineering | GPA: 3.4"
+      date="Expected December 2027"
     />
     <TimeLineElement
       title="University of California, Santa Cruz"
-      subtitle="B.S. Applied Physics"
+      subtitle="B.S. Applied Physics | GPA: 3.5"
       date="June 2025"
     />
     <TimeLineElement
@@ -188,13 +188,90 @@ import TimeLineElement from "../components/cv/TimeLine.astro";
 
   <div class="time-line-container grid gap-4 mb-10">
     <TimeLineElement
-      title="2.45 GHz CMOS Low-Noise Amplifier Design"
-      subtitle="Cadence Spectre, Keysight ADS"
-      date="December 2025"
+      title="CMOS Bandgap Voltage Reference with Error Amplifier"
+      subtitle="Cadence Virtuoso (EE 223)"
+      date="December 2026"
     >
       <ul class="list-disc list-inside space-y-3 text-white/85 leading-relaxed">
         <li class="pl-2">
-          Designed and simulated a 2.45 GHz Low Noise Amplifier using Cadence
+          Designed and simulated a 45nm CMOS bandgap voltage reference in
+          Cadence Virtuoso, combining parasitic vertical PNP CTAT behavior with
+          a scaled PTAT voltage across an 8:1 emitter-area ratio and an 8.9
+          resistor ratio.
+        </li>
+        <li class="pl-2">
+          Achieved a stable reference output of 1.15 V at 300 K (±2% margin of
+          error) with only 1.77 mV variation across -40 °C to 120 °C.
+        </li>
+        <li class="pl-2">
+          Implemented a two-stage differential error amplifier (A = 783) to
+          enforce equal 10 µA branch currents and suppress systematic offset.
+        </li>
+        <li class="pl-2">
+          Stabilized the error amplifier with an RC Miller compensation network,
+          increasing phase margin from ~20° to ~80°.
+        </li>
+        <li class="pl-2">
+          Skills: Analog IC Design, Bandgap Voltage Reference, Cadence Virtuoso,
+          Operational Amplifiers, Frequency Compensation, Circuit Simulation.
+        </li>
+        <li class="pl-2">
+          <a
+            href="/EE223%20Final%20Lab.pdf"
+            target="_blank"
+            class="btn btn-link hover:text-primary-focus transition-colors text-white/85"
+            >View Final Report (PDF)</a
+          >
+        </li>
+      </ul>
+    </TimeLineElement>
+    <TimeLineElement
+      title="FPGA Direct-Mapped Cache Memory Controller"
+      subtitle="Verilog, Xilinx Vivado, Artix-7 (EE 271)"
+      date="December 2026"
+    >
+      <ul class="list-disc list-inside space-y-3 text-white/85 leading-relaxed">
+        <li class="pl-2">
+          Architected a 1 KB direct-mapped cache memory controller (64 lines × 4
+          words/line) in Verilog with a 4 KB simulated backing main memory.
+        </li>
+        <li class="pl-2">
+          Implemented an 8-state Moore FSM control path handling cache hits,
+          cold misses, unaligned byte-offset masking, conflict evictions, and
+          four-word sequential line refills.
+        </li>
+        <li class="pl-2">
+          Verified behavioral and post-synthesis timing at 100 MHz via a
+          self-checking Verilog testbench (<code>tb_cache_system</code>) in
+          Xilinx Vivado, passing all tests with 0 errors.
+        </li>
+        <li class="pl-2">
+          Deployed and validated on a Digilent Nexys A7-100T FPGA (Artix-7) with
+          real-time LED and seven-segment display readouts.
+        </li>
+        <li class="pl-2">
+          Skills: Verilog, FPGA Design, Xilinx Vivado, Computer Architecture,
+          Finite State Machines, Digital Verification.
+        </li>
+        <li class="pl-2">
+          <a
+            href="/EE271%20F26%20Group%205%20Project%20Report.pdf"
+            target="_blank"
+            class="btn btn-link hover:text-primary-focus transition-colors text-white/85"
+            >View Final Report (PDF)</a
+          >
+        </li>
+      </ul>
+    </TimeLineElement>
+    <TimeLineElement
+      title="2.45 GHz CMOS Low-Noise Amplifier Design"
+      subtitle="Cadence Spectre, Keysight ADS"
+      date="May 2026"
+    >
+      <ul class="list-disc list-inside space-y-3 text-white/85 leading-relaxed">
+        <li class="pl-2">
+          Designed and simulated a 2.45 GHz common-source Low Noise Amplifier
+          with inductive source degeneration and cascode boosting using Cadence
           and Keysight Advanced Design System.
         </li>
         <li class="pl-2">
@@ -202,9 +279,10 @@ import TimeLineElement from "../components/cv/TimeLine.astro";
           1.25 dB within a 2 mW power constraint.
         </li>
         <li class="pl-2">
-          Implemented a common-source amplifier with inductive source
-          degeneration using <code>nmos1v_nat</code> devices for optimal high-frequency
-          performance.
+          Designed a flat-temperature-coefficient current generator using
+          PTAT/CTAT voltage summation for robust bias stability, using <code
+            >nmos1v_nat</code
+          > devices for optimal high-frequency performance.
         </li>
         <li class="pl-2">
           Evaluated and compared lumped and distributed matching networks for
